@@ -14,7 +14,7 @@
 ### 方式 A：GitHub Release（免登录直链）
 👉 https://github.com/TheFaithy/ielts-audio/releases/latest
 
-下载 `TheFaithy_听力音频包.zip`（约 1.60 GiB，在 GitHub 2 GiB 限制内）。
+下载资产 **`TheFaithy-IELTS-Audio-Pack.zip`**（约 1.60 GiB，直链：https://github.com/TheFaithy/ielts-audio/releases/download/v1.0.0/TheFaithy-IELTS-Audio-Pack.zip ，在 GitHub 2 GiB 限制内）。
 
 ### 方式 B：国内网盘（免加速器）
 - 夸克 / 123 云盘分享链接：**待补充**（上传完成后更新到此处）
