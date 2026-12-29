@@ -17,14 +17,17 @@
 下载资产 **`TheFaithy-IELTS-Audio-Pack.zip`**（约 1.60 GiB，直链：https://github.com/TheFaithy/ielts-audio/releases/download/v1.0.0/TheFaithy-IELTS-Audio-Pack.zip ，在 GitHub 2 GiB 限制内）。
 
 ### 方式 B：国内网盘（免加速器）
-- 夸克 / 123 云盘分享链接：**待补充**（上传完成后更新到此处）
+- **夸克网盘（`.7z` 压缩包）**：https://pan.quark.cn/s/c6ccb466b525?pwd=yjG8
+  - 提取码：**`yjG8`**
+  - 文件名：`TheFaithy_听力音频包.7z`（下载后用 7-Zip / Bandizip 或夸克客户端解压，解压后第一层直接是 `P1`~`P4` 目录）
+- 若用夸克下载不方便，直接用上方 **方式 A（GitHub Release）** 即可。
 
 ## 二、放在哪个路径？（两种方法任选）
 
 程序查找音频的顺序是：**`listening_audio_dir.txt` 指定目录** > **仓库根目录 `listening_audio/`** > 旧缓存 `src/subsys/listening_audio/`。
 
 ### 方法一：免拷贝，`listening_audio_dir.txt` 指向文件夹（最省事）
-1. 把下载的 zip 解压到任意位置（或直接用网盘下载的整个 `TheFaithy_听力音频包` 文件夹），确保**文件夹第一层直接是 `P1`、`P2`、`P3`、`P4` 目录**。
+1. 把下载的 zip / .7z 压缩包解压到任意位置（或直接用网盘下载的整个 `TheFaithy_听力音频包` 文件夹），确保**文件夹第一层直接是 `P1`、`P2`、`P3`、`P4` 目录**。
 2. 在练习号**仓库根目录**（能看到 `src` 文件夹、`README.md` 的那一层）新建文本文件 **`listening_audio_dir.txt`**。
 3. 用记事本打开，**只写一行**上面那个文件夹的绝对路径，保存关闭，例如：
    ```text
