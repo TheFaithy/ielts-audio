@@ -1,11 +1,11 @@
 {
   "package_name": "TheFaithy 听力音频包",
-  "generated_at": "2026-12-29 14:23:54",
+  "generated_at": "2026-12-29 14:34:58",
   "expected_total": 217,
-  "files_count": 206,
-  "total_bytes": 1611574704,
-  "total_mb": 1536.92,
-  "missing_count": 11,
+  "files_count": 217,
+  "total_bytes": 1681093604,
+  "total_mb": 1603.22,
+  "missing_count": 0,
   "files": [
     {
       "path": "8月更新/124. P3 Maths Ability Research/audio.mp3",
@@ -1192,6 +1192,14 @@
       ]
     },
     {
+      "path": "P4/次高频/102. P4 Sea Urchins/audio.mp3",
+      "size": 4318006,
+      "size_mb": 4.12,
+      "pages": [
+        "P4\\次高频\\102. P4 Sea Urchins\\102. P4 Sea Urchins.html"
+      ]
+    },
+    {
       "path": "P4/次高频/112. P4 The Berbers/audio.mp3",
       "size": 10345580,
       "size_mb": 9.87,
@@ -1240,6 +1248,30 @@
       ]
     },
     {
+      "path": "P4/次高频/52. P4 Underwater Archaeological Sites/audio.mp3",
+      "size": 7985571,
+      "size_mb": 7.62,
+      "pages": [
+        "P4\\次高频\\52. P4 Underwater Archaeological Sites\\52. P4 Underwater Archaeological Sites.html"
+      ]
+    },
+    {
+      "path": "P4/次高频/53. P4 Early gold mining in the Otago region/audio.mp3",
+      "size": 5415540,
+      "size_mb": 5.16,
+      "pages": [
+        "P4\\次高频\\53. P4 Early gold mining in the Otago region\\53. P4 Early gold mining in the Otago region.html"
+      ]
+    },
+    {
+      "path": "P4/次高频/63. P4 the Antikythera mechanism/audio.mp3",
+      "size": 7765724,
+      "size_mb": 7.41,
+      "pages": [
+        "P4\\次高频\\63. P4 the Antikythera mechanism\\63. P4 the Antikythera mechanism.html"
+      ]
+    },
+    {
       "path": "P4/次高频/72. P4 Monarch Butterflies (VIP)/audio.mp3",
       "size": 3644208,
       "size_mb": 3.48,
@@ -1253,6 +1285,14 @@
       "size_mb": 7.71,
       "pages": [
         "P4\\次高频\\74. P4 The Mangrove\\74. P4 The Mangrove.html"
+      ]
+    },
+    {
+      "path": "P4/次高频/78. P4 History of Music in Britain/audio.mp3",
+      "size": 7063971,
+      "size_mb": 6.74,
+      "pages": [
+        "P4\\次高频\\78. P4 History of Music in Britain\\78. P4 History of Music in Britain.html"
       ]
     },
     {
@@ -1488,11 +1528,35 @@
       ]
     },
     {
+      "path": "P4/高频/18. P4 Reintroducing the Beaver Population to Britain/audio.mp3",
+      "size": 5808839,
+      "size_mb": 5.54,
+      "pages": [
+        "P4\\高频\\18. P4 Reintroducing the Beaver Population to Britain\\18. P4 Reintroducing the Beaver Population to Britain.html"
+      ]
+    },
+    {
       "path": "P4/高频/2. P4 Heat Pump Technology (VIP) (9.27纸笔)/audio.mp3",
       "size": 3851684,
       "size_mb": 3.67,
       "pages": [
         "P4\\高频\\2. P4 Heat Pump Technology (VIP) (9.27纸笔)\\2. P4 Heat Pump Technology (VIP) (9.27纸笔).html"
+      ]
+    },
+    {
+      "path": "P4/高频/20. P4 Ancient cave art symbols/audio.mp3",
+      "size": 6703690,
+      "size_mb": 6.39,
+      "pages": [
+        "P4\\高频\\20. P4 Ancient cave art symbols\\20. P4 Ancient cave art symbols.html"
+      ]
+    },
+    {
+      "path": "P4/高频/21. P4 The Vikings/audio.mp3",
+      "size": 7672937,
+      "size_mb": 7.32,
+      "pages": [
+        "P4\\高频\\21. P4 The Vikings\\21. P4 The Vikings.html"
       ]
     },
     {
@@ -1600,6 +1664,14 @@
       ]
     },
     {
+      "path": "P4/高频/69. P4 Crocodile Study/audio.mp3",
+      "size": 7921205,
+      "size_mb": 7.55,
+      "pages": [
+        "P4\\高频\\69. P4 Crocodile Study\\69. P4 Crocodile Study.html"
+      ]
+    },
+    {
       "path": "P4/高频/7. P4 Company Outsourcing (VIP)/audio.mp3",
       "size": 4339532,
       "size_mb": 4.14,
@@ -1613,6 +1685,14 @@
       "size_mb": 4.47,
       "pages": [
         "P4\\高频\\75. P4 White-lipped Grove Snail (VIP)\\75. P4 White-lipped Grove Snail (VIP).html"
+      ]
+    },
+    {
+      "path": "P4/高频/8. P4 Natural Rubber Production/audio.mp3",
+      "size": 3814756,
+      "size_mb": 3.64,
+      "pages": [
+        "P4\\高频\\8. P4 Natural Rubber Production\\8. P4 Natural Rubber Production.html"
       ]
     },
     {
@@ -1640,6 +1720,14 @@
       ]
     },
     {
+      "path": "P4/高频/93. P4 The Music of Salvatore Sciarrino/audio.mp3",
+      "size": 5048661,
+      "size_mb": 4.81,
+      "pages": [
+        "P4\\高频\\93. P4 The Music of Salvatore Sciarrino\\93. P4 The Music of Salvatore Sciarrino.html"
+      ]
+    },
+    {
       "path": "P4/高频/94. P4 Oxytocin and Trust/audio.mp3",
       "size": 9616940,
       "size_mb": 9.17,
@@ -1656,17 +1744,5 @@
       ]
     }
   ],
-  "missing": [
-    "P4/次高频/102. P4 Sea Urchins/audio.mp3",
-    "P4/次高频/52. P4 Underwater Archaeological Sites/audio.mp3",
-    "P4/次高频/53. P4 Early gold mining in the Otago region/audio.mp3",
-    "P4/次高频/63. P4 the Antikythera mechanism/audio.mp3",
-    "P4/次高频/78. P4 History of Music in Britain/audio.mp3",
-    "P4/高频/18. P4 Reintroducing the Beaver Population to Britain/audio.mp3",
-    "P4/高频/20. P4 Ancient cave art symbols/audio.mp3",
-    "P4/高频/21. P4 The Vikings/audio.mp3",
-    "P4/高频/69. P4 Crocodile Study/audio.mp3",
-    "P4/高频/8. P4 Natural Rubber Production/audio.mp3",
-    "P4/高频/93. P4 The Music of Salvatore Sciarrino/audio.mp3"
-  ]
+  "missing": []
 }
